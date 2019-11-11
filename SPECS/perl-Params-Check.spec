@@ -2,7 +2,7 @@ Name:           perl-Params-Check
 # Epoch to compete with perl.spec
 Epoch:          1
 Version:        0.38
-Release:        395%{?dist}
+Release:        396%{?dist}
 Summary:        Generic input parsing/checking mechanism
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -49,6 +49,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1:0.38-396
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1:0.38-395
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
